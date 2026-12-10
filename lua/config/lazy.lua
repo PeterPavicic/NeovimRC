@@ -37,5 +37,5 @@ require("lazy").setup({
   install = { colorscheme = { "unokai" } },
 
   -- automatically check for plugin updates
-  checker = { enabled = true },
+  checker = { enabled = false },
 })
