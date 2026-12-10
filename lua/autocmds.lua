@@ -6,7 +6,7 @@ local usercmd = vim.api.nvim_create_user_command
 autocmd("TextYankPost", {
   desc = "Highlight when yanking text",
   callback = function()
-    vim.highlight.on_yank()
+    vim.hl.hl_op()
   end,
 })
 
