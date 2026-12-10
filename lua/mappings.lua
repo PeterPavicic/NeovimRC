@@ -49,9 +49,6 @@ map("n", "<leader>Y", [["+Y]], { desc = "Yank to system clipboard" })
 map("n", "<leader>p", '"+p', { desc = "Paste from system clipboard" })
 map("n", "<leader>P", '"+P', { desc = "Paste from system clipboard" })
 
--- avoid Ex mode
-map("n", "Q", "<nop>")
-
 -- Open :h help for word under cursor
 -- map("n", "<leader>h", [[:h <<C-r><C-w><CR>]], { desc = "Search word under cursor in manual"} )
 
