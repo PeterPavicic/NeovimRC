@@ -113,7 +113,7 @@ map("n", "<leader>th", require("telescope.builtin").colorscheme, { desc = "teles
 
 -- git
 map("n", "<leader>fc", require("telescope.builtin").git_commits, { desc = "telescope git commits" })
-map("n", "<leader>fgst", require("telescope.builtin").git_status, { desc = "telescope git status" })
+map("n", "<leader>fs", require("telescope.builtin").git_status, { desc = "telescope git status" })
 
 -- GIT INTEGRATION
 -- FUGITIVE
